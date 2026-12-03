@@ -1,61 +1,42 @@
 <div align="center">
 
-# `j03lf4r14s` 👋
+# j03lf4r14s
 
-### `Desenvolvimento • Automação • Análise de Dados`
+### Desenvolvimento de soluções para análise, produtividade e operações
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Bem-vindo+ao+meu+perfil;Transformando+dados+em+soluções;Criando+projetos+e+aprendendo+sempre" alt="Texto animado" />
+**Transformando desafios do dia a dia em ferramentas práticas e organizadas.**
 
-</div>
-
----
-
-```bash
-$ whoami
-j03lf4r14s
-
-$ especialidades
-> Desenvolvimento de sistemas
-> Automação de processos
-> Análise de produtividade
-> Monitoramento operacional
-> Dashboards e relatórios
-```
-
-## 🚀 Projetos em destaque
-
-- [Analise-de-Recorrencia](https://github.com/j03lf4r14s/Analise-de-Recorrencia)
-- [SILVERPLAY](https://github.com/j03lf4r14s/SILVERPLAY)
-- [Meu-Controle-Financeiro-2.0](https://github.com/j03lf4r14s/Meu-Controle-Financeiro-2.0)
-- [SILVERNET-SLA-MONITOR](https://github.com/j03lf4r14s/SILVERNET-SLA-MONITOR)
-- [Analisador-de-OS-Recorrentes](https://github.com/j03lf4r14s/Analisador-de-OS-Recorrentes)
-- [Meu Laboratório de Código](https://github.com/j03lf4r14s/-Meu-Laboratorio-de-Codigo-)
-
-## 🛠️ Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-```text
-┌─ Relatórios ─ Análises ─ Indicadores ─ Automação ─ Dashboards ─┐
-└──────────────────── Sempre evoluindo ───────────────────────────┘
-```
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=j03lf4r14s&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=j03lf4r14s&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+[![GitHub](https://img.shields.io/badge/GitHub-j03lf4r14s-181717?style=flat-square&logo=github)](https://github.com/j03lf4r14s)
 
 </div>
 
 ---
 
+## Sobre
+
+Crio projetos voltados à análise de dados operacionais, acompanhamento de produtividade, identificação de recorrências e organização de processos. Meu foco é desenvolver soluções úteis, com informações claras e uma experiência simples de usar.
+
+## Projetos em destaque
+
+| Projeto | Foco |
+| --- | --- |
+| [Análise de Recorrência](https://github.com/j03lf4r14s/Analise-de-Recorrencia) | Análise de ocorrências recorrentes e apoio à identificação de padrões. |
+| [Análise de Produtividade — Suporte N1/N2](https://github.com/j03lf4r14s/Analise-de-Produtividade-Suporte-N1-N2) | Acompanhamento de indicadores e produtividade de suporte. |
+| [SILVERNET SLA Monitor](https://github.com/j03lf4r14s/SILVERNET-SLA-MONITOR) | Monitoramento relacionado a SLA e acompanhamento operacional. |
+| [Analisador de OS Recorrentes](https://github.com/j03lf4r14s/Analisador-de-OS-Recorrentes) | Organização e análise de ordens de serviço recorrentes. |
+| [Painel de Relatórios Comparativos](https://github.com/j03lf4r14s/Painel-de-RelatOrios-Comparativos) | Consulta e comparação de informações em relatórios. |
+| [Meu Controle Financeiro 2.0](https://github.com/j03lf4r14s/Meu-Controle-Financeiro-2.0) | Projeto pessoal para controle e organização financeira. |
+
+## Áreas de interesse
+
+`Análise de dados` · `Produtividade` · `Monitoramento operacional` · `Relatórios` · `Automação de processos`
+
+---
+
 <div align="center">
 
-```text
-> status: em constante evolução...
-```
+<a href="https://github.com/j03lf4r14s?tab=repositories">Veja meus repositórios</a>
+
+<sub>Em constante aprendizado e evolução.</sub>
 
 </div>
